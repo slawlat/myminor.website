@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>People Help Medical</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <!-- Landing -->
+    <section id="landing" class="visible">
+      <h1>Welcome to People Help Medical</h1>
+      <div class="landing-buttons">
+        <button id="showLoginBtn">Login</button>
+        <button id="showRegisterBtn">Register</button>
+      </div>
+
+      <div id="loginFormContainer" class="form-container hidden">
+        <h2>Login</h2>
+        <form id="loginForm">
+          <label for="loginEmail">Email:</label>
+          <input id="loginEmail" type="email" required />
+          <label for="loginPassword">Password:</label>
+          <input id="loginPassword" type="password" required />
+          <button type="submit">Login</button>
+        </form>
+        <button id="backToLandingFromLogin" class="back-btn">Back</button>
+      </div>
+
+      <div id="registerFormContainer" class="form-container hidden">
+        <h2>Register</h2>
+        <form id="registerForm">
+          <label for="regName">Full Name:</label>
+          <input id="regName" type="text" required />
+          <label for="regEmail">Email:</label>
+          <input id="regEmail" type="email" required />
+          <label for="regPassword">Password:</label>
+          <input id="regPassword" type="password" required />
+          <label for="regConfirmPassword">Confirm Password:</label>
+          <input id="regConfirmPassword" type="password" required />
+          <button type="submit">Register</button>
+        </form>
+        <button id="backToLandingFromRegister" class="back-btn">Back</button>
+      </div>
+    </section>
+
+    <!-- Dashboard -->
+    <section id="dashboard" class="hidden">
+      <h2>Dashboard</h2>
+      <p>Welcome! Choose an option below:</p>
+      <div class="dashboard-buttons">
+        <button id="btnOPD">OPD Card Fill-Up</button>
+        <button id="btnContactDoctor">Contact the Doctor</button>
+        <button id="btnDiseaseInfo">Common Disease & Information</button>
+      </div>
+      <button id="logoutBtn" class="back-btn">Logout</button>
+    </section>
+
+    <!-- OPD -->
+    <section id="opd" class="hidden content-section">
+      <h2>OPD Card Fill-Up</h2>
+      <form id="opdForm">
+        <label for="patientName">Patient Name</label>
+        <input type="text" id="patientName" required />
+        <label for="age">Age</label>
+        <input type="number" min="0" max="120" id="age" required />
+        <label for="gender">Gender</label>
+        <select id="gender" required>
+          <option value="">Select</option>
+          <option>Male</option>
+          <option>Female</option>
+          <option>Other</option>
+        </select>
+        <label for="date">Date</label>
+        <input type="date" id="date" required />
+        <label for="problem">Problem</label>
+        <textarea id="problem" rows="2"></textarea>
+        <label for="doctorName">Doctor's Name</label>
+        <input type="text" id="doctorName" />
+        <button type="submit">Submit</button>
+      </form>
+      <button class="backToDashboard">Back to Dashboard</button>
+    </section>
+
+    <!-- Contact Doctor -->
+    <section id="contactDoctor" class="hidden content-section">
+      <h2>Contact the Doctor</h2>
+      <form id="contactForm">
+        <label>Your Name</label>
+        <input type="text" id="yourName" required />
+        <label>Email</label>
+        <input type="email" id="yourEmail" required />
+        <label>Doctor</label>
+        <select id="doctorSelect">
+          <option>Dr. Zosangliana</option>
+          <option>Dr. Vanlalfelli</option>
+          <option>Dr. Hrekima</option>
+          <option>Dr. Liannguri</option>
+        </select>
+        <label>Message</label>
+        <textarea id="message" rows="3"></textarea>
+        <button type="submit">Send</button>
+      </form>
+      <button class="backToDashboard">Back to Dashboard</button>
+    </section>
+
+    <!-- Disease Info -->
+    <section id="diseaseInfo" class="hidden content-section">
+      <h2>Common Diseases & Information</h2>
+      <div class="disease-list">
+        <article class="disease-card">
+          <h3>Diabetes</h3>
+          <p>Chronic condition affecting blood sugar regulation.</p>
+          <strong>Recommended Medicine:</strong> Metformin, Insulin
+        </article>
+        <article class="disease-card">
+          <h3>Hypertension</h3>
+          <p>Consistently high blood pressure; risks heart and kidney health.</p>
+          <strong>Recommended Medicine:</strong> Amlodipine, Lisinopril
+        </article>
+      </div>
+      <button class="backToDashboard">Back to Dashboard</button>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
